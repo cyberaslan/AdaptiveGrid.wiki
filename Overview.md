@@ -1,5 +1,5 @@
 # AdaptiveGrid
-##  Overview
+##  About
 Adaptive UIBehaviour with auto-layout and flexible settings.
 
 1. No need to count or control cell size manually (in units) and ajust to parent size changes.
